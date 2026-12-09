@@ -10,7 +10,7 @@ draft: false
 autoAds: true
 summary: 'I built a HomeView-inspired smart home display using a Waveshare ESP32-P4 touchscreen, a custom 3D-printed stand and Tessera to control Home Assistant devices completely locally.'
 imageUrl: /static/images/2026/diy-homeview/cover.webp
-youtubeLink: ""
+youtubeLink: "https://www.youtube.com/embed/7NptErTmoRs"
 suggestedArticles:
   - title: "A Local E-Paper Dashboard for Home Assistant "
     url: "https://smarthomecircle.com/seeed-studio-xiao-epaper-dashboard-home-assistant"
@@ -99,7 +99,7 @@ Another problem I faced was that the 3D-printed stand was too lightweight to sup
 
 To solve this, I made the base hollow and filled it with sand before sealing it with a bottom cover. This added enough weight to make the stand sturdy and stable.
 
-You can download the [3D model files here](LINK) and modify the design based on your requirements.
+You can download the [3D model files here](https://www.printables.com/model/1947800-diy-homeview-waveshare-7-inch-esp32-p4) and modify the design based on your requirements.
 
 ## Building the User Interface Using Tessera
 
